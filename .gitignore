@@ -1,0 +1,20 @@
+# local workspace
+/local/
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# env
+.env
+.env.*
+!.env.example
+
+# node
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# python
+__pycache__/
+.venv/
