@@ -1,0 +1,35 @@
+:root {
+  /* 기본 */
+  --ink: #1b0f1e;
+  --red: #c8202c;
+  --gold: #ffb52e;
+  --cream: #fff1d2;
+  --wood: #5b2c22;
+  --white: #fff;
+
+  /* 배경 */
+  --bg: #2a1020;
+  --btn-bg: #7c3f22;
+  --world-bg: #143c33;
+  --wood-light: #a4572d;
+  --talk-bg: #241a4a;
+  --face-bg: #4fb184;
+  --paper: #fffdf2;
+
+  /* 글자 */
+  --text-brown: #7a4a35;
+  --th-text: #e7b99a;
+  --receipt-heading: #a11a2c;
+
+  /* 선 */
+  --table-line: #4a2028;
+  --dot-line: #a98b62;
+  --map-line: #b7a78c;
+
+  /* 반투명 */
+  --bevel-light: #ffffff59;
+  --bevel-dark: #00000047;
+  --title-overlay: #1b0f1ee0;
+  --backdrop: #1b0f1ecc;
+  --leader-line: #1b0f1e66;
+}
